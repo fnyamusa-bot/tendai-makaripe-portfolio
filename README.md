@@ -1,13 +1,13 @@
 # Tendai Makaripe — Portfolio
 
-Single-page journalist portfolio: plain HTML + Tailwind (CDN). No build step.
+Single-page journalist portfolio: plain HTML + precompiled Tailwind (`styles.css`).
 
 ## Wiring up
-- Photos live in `images/`. To add one to the gallery, copy a `<figure>` block in the "From the Field" section. To add an award, copy an `<li>` in the "Awards" section.
+- Page order follows Tendai's December 2026 review: introduction, featured story, newsrooms (TNN, Children's Voices), what happened next, selected reporting, about, teaching, research, books, awards, photographs, contact.
+- Photos live in `images/`. To add one, copy a `<figure>` block in "Reporting and recognition". To add an award group, copy an `<article>` in "Awards".
 - Archived PDFs go in `clips/` as `story-1.pdf`, `story-2.pdf`, …
-- Content comes from the April 2025 portfolio PDF. Stories without a known web link have no "Read Story" button.
 - Add a story by copying an `<article class="clip">` block and setting
-  `data-category` to `health`, `rights`, `accountability` or `research`.
+  `data-category` to `health`, `children`, `citizenship` or `accountability`. Research and books have their own sections.
 
 ## Deploy
 Import this repo in Vercel (Framework preset: **Other**, no build command). Every push to `main` redeploys.

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tendai Makaripe | Journalist, Researcher, Media Trainer</title>
-  <meta name="description" content="Tendai Makaripe is Managing Editor of The Narrative Network (TNN), an award-winning Zimbabwean journalist, academic researcher and media trainer, and founder of Children's Voices." />
-  <meta property="og:title" content="Tendai Makaripe | Journalist" />
-  <meta property="og:description" content="Managing Editor of The Narrative Network. Award-winning Zimbabwean journalist, academic researcher and media trainer." />
+  <title>Tendai Makaripe | Zimbabwean journalist, editor and researcher</title>
+  <meta name="description" content="Explore Tendai Makaripe’s reporting from Zimbabwe, his work at The Narrative Network and Children’s Voices, and his research on media and politics." />
+  <meta property="og:title" content="Tendai Makaripe | Zimbabwean journalist, editor and researcher" />
+  <meta property="og:description" content="Explore Tendai Makaripe’s reporting from Zimbabwe, his work at The Narrative Network and Children’s Voices, and his research on media and politics." />
   <meta property="og:image" content="images/headshot.jpg" />
 
   <!-- Fonts: Newsreader (editorial serif) + Inter (UI sans) -->
@@ -17,8 +17,9 @@
   <style>
     html { -webkit-text-size-adjust: 100%; }
     body { text-rendering: optimizeLegibility; -webkit-font-smoothing: antialiased; }
-    section[id], footer[id] { scroll-margin-top: 5rem; }
+    section[id], footer[id], article[id], div[id] { scroll-margin-top: 5rem; }
     .clip[hidden] { display: none; }
+    @media (max-width: 639px) { #clips.collapsed .clip.extra { display: none; } }
     ::selection { background: #7a2131; color: #faf7f1; }
   </style>
 </head>
@@ -29,14 +30,16 @@
 
   <!-- ============================== HEADER ============================== -->
   <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur border-b border-rule">
-    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-3 md:h-16 md:py-0 flex flex-col md:flex-row md:items-center md:justify-between gap-2 md:gap-4">
       <a href="#top" class="font-serif text-xl sm:text-2xl font-semibold tracking-tight text-ink whitespace-nowrap">
         Tendai <span class="italic font-normal">Makaripe</span>
       </a>
       <nav aria-label="Primary">
-        <ul class="flex items-center gap-4 sm:gap-8 font-sans text-[12px] sm:text-sm font-medium uppercase tracking-[0.12em] text-ink-soft">
-          <li><a href="#work" class="hover:text-accent transition-colors">Work</a></li>
+        <ul class="flex flex-wrap items-center gap-x-4 gap-y-1 sm:gap-x-7 font-sans text-[11px] sm:text-sm font-medium uppercase tracking-[0.12em] text-ink-soft">
+          <li><a href="#latest" class="hover:text-accent transition-colors">Work</a></li>
           <li><a href="#about" class="hover:text-accent transition-colors">About</a></li>
+          <li><a href="#research" class="hover:text-accent transition-colors">Research</a></li>
+          <li><a href="#awards" class="hover:text-accent transition-colors">Awards</a></li>
           <li><a href="#contact" class="hover:text-accent transition-colors">Contact</a></li>
         </ul>
       </nav>
@@ -45,470 +48,521 @@
 
   <main id="main">
 
-    <!-- ============================== HERO ============================== -->
-    <section id="top" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-16 sm:pt-24 pb-14 sm:pb-20">
-      <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-6">Managing Editor, The Narrative Network</p>
+    <!-- ============================== INTRODUCTION ============================== -->
+    <section id="top" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 pt-14 sm:pt-24 pb-14 sm:pb-20">
+      <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-6">Journalist, editor and media trainer based in Harare, Zimbabwe</p>
       <h1 class="font-serif text-5xl sm:text-7xl lg:text-8xl font-semibold leading-[0.95] tracking-tight">
         Tendai<br class="hidden sm:block" /> Makaripe
       </h1>
-      <div class="mt-8 sm:mt-10 max-w-3xl border-l-2 border-accent pl-5 sm:pl-6">
+      <div class="mt-8 sm:mt-10 max-w-3xl border-l-2 border-accent pl-5 sm:pl-6 space-y-5">
         <p class="font-serif text-2xl sm:text-3xl leading-snug font-medium text-ink">
-          Award-winning Zimbabwean journalist reporting on health, children’s rights and statelessness, giving a voice to the people the system leaves out.
+          I report on what happens when a family cannot afford medical care, a child loses a place in school or an insurer refuses to pay a claim. I’m managing editor of <a href="#tnn" class="underline underline-offset-4 decoration-1 hover:text-accent">The Narrative Network</a> and founding editor of <a href="#childrens-voices" class="underline underline-offset-4 decoration-1 hover:text-accent">Children’s Voices</a>.
+        </p>
+        <p class="text-lg sm:text-xl leading-relaxed text-ink-soft">
+          I’ve received <a href="#awards" class="underline underline-offset-4 decoration-1 hover:text-accent">21 journalism honours in three years</a>, including seven wins at Zimbabwe’s National Journalism and Media Awards.
         </p>
       </div>
       <div class="mt-10 flex flex-wrap gap-3 font-sans text-sm">
-        <a href="#work" class="inline-flex items-center gap-2 bg-ink text-paper px-5 py-3 hover:bg-accent transition-colors">Read selected work <span aria-hidden="true">↓</span></a>
-        <a href="#contact" class="inline-flex items-center gap-2 border border-ink/80 px-5 py-3 hover:border-accent hover:text-accent transition-colors">Get in touch</a>
+        <a href="#latest" class="inline-flex items-center gap-2 bg-ink text-paper px-5 py-3 hover:bg-accent transition-colors">Read my reporting <span aria-hidden="true">↓</span></a>
+        <a href="#follow-ups" class="inline-flex items-center gap-2 border border-ink/80 px-5 py-3 hover:border-accent hover:text-accent transition-colors">What happened next</a>
+        <a href="#contact" class="inline-flex items-center gap-2 border border-ink/80 px-5 py-3 hover:border-accent hover:text-accent transition-colors">Contact me</a>
       </div>
-
-      <dl class="mt-14 sm:mt-20 grid grid-cols-1 sm:grid-cols-3 border-t border-rule">
-        <div class="py-5 sm:pr-6 border-b sm:border-b-0 sm:border-r border-rule">
-          <dt class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Now</dt>
-          <dd class="mt-1 text-xl font-medium">Managing Editor, <a href="https://thenarrativenetwork.org/" target="_blank" rel="noopener" class="underline underline-offset-4 decoration-1 hover:text-accent">The Narrative Network</a> (TNN)</dd>
-        </div>
-        <div class="py-5 sm:px-6 border-b sm:border-b-0 sm:border-r border-rule">
-          <dt class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Recognition</dt>
-          <dd class="mt-1 text-xl font-medium"><a href="#awards" class="hover:text-accent">Nearly 20 journalism awards</a></dd>
-        </div>
-        <div class="py-5 sm:pl-6">
-          <dt class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Founder</dt>
-          <dd class="mt-1 text-xl font-medium">Children’s Voices</dd>
-        </div>
-      </dl>
     </section>
 
-    <!-- ============================== ABOUT ============================== -->
-    <section id="about" class="border-t border-rule" aria-labelledby="about-heading">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid md:grid-cols-12 gap-10 md:gap-14">
-        <!-- Column 1: Headshot -->
-        <div class="md:col-span-5">
-          <figure class="md:sticky md:top-24">
-            <div class="border border-ink/10 p-2 sm:p-3 bg-white">
-              <div class="aspect-[4/5] bg-rule overflow-hidden">
-                <img src="images/headshot.jpg" alt="Tendai Makaripe in a grey three-piece suit, glasses and bow tie" width="851" height="1280" class="w-full h-full object-cover object-top" />
-              </div>
-            </div>
-            <figcaption class="mt-3 text-sm italic text-ink-mute">Tendai Makaripe at the 2025 Insurance and Pensions Media Awards.</figcaption>
-          </figure>
+    <!-- ============================== FEATURED STORY ============================== -->
+    <section id="latest" class="border-t border-rule bg-paper-deep" aria-labelledby="featured-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-20 grid md:grid-cols-12 gap-6 md:gap-10">
+        <div class="md:col-span-3">
+          <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent">Featured story</p>
         </div>
-
-        <!-- Column 2: Bio -->
-        <div class="md:col-span-7">
-          <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Biography</p>
-          <h2 id="about-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight mb-8">About</h2>
-
-          <div class="max-w-[38rem] text-[1.1875rem] sm:text-xl leading-[1.7] text-ink-soft space-y-6">
-            <p class="first-letter:float-left first-letter:font-serif first-letter:text-7xl first-letter:leading-[0.8] first-letter:font-semibold first-letter:mr-3 first-letter:mt-1 first-letter:text-accent">
-              Tendai Makaripe is a decorated Zimbabwean journalist, academic researcher and media trainer with a strong background in journalism, teaching and research. He is currently the Managing Editor of <a href="https://thenarrativenetwork.org/" target="_blank" rel="noopener" class="underline underline-offset-4 decoration-1 hover:text-accent">The Narrative Network</a> (TNN). He is also the founder of Children’s Voices, an online platform focusing on children’s issues, and has earned nearly 20 awards for excellence in journalism across diverse areas such as environmental reporting and human rights-based education.
-            </p>
-            <p>Academically, he holds a Master’s degree and a Bachelor’s degree in Political Science from the University of Zimbabwe, as well as a Diploma in Journalism and Communication.</p>
-            <p>As a lecturer, Tendai has taught subjects ranging from Mass Communication Research to International Affairs. His research, often focused on media, politics and governance in Africa, has enriched scholarly discussion in these fields.</p>
-            <p>Beyond the newsroom, Tendai is the author of <em>Bleeding Hearts</em>, a relationship guide for young people, and has edited several notable books, including <em>The Cactus Creed</em>.</p>
+        <article class="md:col-span-9">
+          <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">The Narrative Network <span aria-hidden="true">·</span> Follow-up <span aria-hidden="true">·</span> <time datetime="2026-11-19">19 November 2026</time></p>
+          <h2 id="featured-heading" class="mt-3 font-serif text-3xl sm:text-5xl font-semibold leading-tight tracking-tight">
+            <a href="https://thenarrativenetwork.org/news/girl-displaced-by-warwick-farm-demolitions-returns-to-school" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Back in class after the Warwick Farm demolitions</a>
+          </h2>
+          <p class="mt-5 text-lg sm:text-xl leading-relaxed text-ink-soft max-w-2xl">After her family lost their home, a ten-year-old girl stopped going to school. I followed up when viewers helped the family find somewhere to live. She was back in time for her exams.</p>
+          <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3 font-sans text-sm">
+            <a href="https://thenarrativenetwork.org/news/girl-displaced-by-warwick-farm-demolitions-returns-to-school" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the follow-up at The Narrative Network <span aria-hidden="true">↗</span></a>
+            <a href="https://thenarrativenetwork.org/authors/tendai-makaripe" target="_blank" rel="noopener" class="text-ink-soft hover:text-ink underline underline-offset-4">All my TNN stories <span aria-hidden="true">↗</span></a>
           </div>
+        </article>
+      </div>
+    </section>
 
-          <dl class="mt-10 pt-8 border-t border-rule grid grid-cols-1 sm:grid-cols-2 gap-6 font-sans text-sm">
-            <div>
-              <dt class="text-xs uppercase tracking-[0.15em] text-ink-mute mb-1">Current role</dt>
-              <dd class="text-ink">Managing Editor, <a href="https://thenarrativenetwork.org/" target="_blank" rel="noopener" class="underline underline-offset-4 decoration-1 hover:text-accent">The Narrative Network</a></dd>
+    <!-- ============================== NEWSROOMS ============================== -->
+    <section id="newsrooms" class="border-t border-rule" aria-labelledby="newsrooms-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Editorial leadership</p>
+        <h2 id="newsrooms-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">Two newsrooms, two purposes</h2>
+
+        <!-- The Narrative Network -->
+        <div id="tnn" class="mt-12 grid md:grid-cols-12 gap-8 md:gap-10 border-t border-rule pt-10">
+          <div class="md:col-span-4">
+            <h3 class="font-serif text-3xl font-semibold tracking-tight">
+              <a href="https://thenarrativenetwork.org/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">The Narrative Network</a>
+            </h3>
+            <p class="mt-1 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Managing editor</p>
+            <div class="mt-5 space-y-4 text-lg leading-relaxed text-ink-soft">
+              <p>I lead editorial planning at The Narrative Network, an independent newsroom covering Zimbabwe and Africa. I work with reporters to decide which stories to pursue, what evidence we need and whose account is missing. I edit news and features and help plan video coverage.</p>
+              <p>I also report and write. My work ranges from the way insurers handle claims to the choices Zimbabwe faces as it develops its own technology.</p>
             </div>
-            <div>
-              <dt class="text-xs uppercase tracking-[0.15em] text-ink-mute mb-1">Education</dt>
-              <dd class="text-ink">Master’s and Bachelor’s in Political Science, University of Zimbabwe</dd>
+            <a href="https://thenarrativenetwork.org/authors/tendai-makaripe" target="_blank" rel="noopener" class="mt-5 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">All my TNN stories <span aria-hidden="true">↗</span></a>
+          </div>
+          <ul class="md:col-span-8 divide-y divide-rule border-y border-rule">
+            <li class="py-6">
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">News <span aria-hidden="true">·</span> <time datetime="2026-12-11">11 December 2026</time></p>
+              <h4 class="mt-2 font-serif text-2xl font-semibold leading-tight"><a href="https://thenarrativenetwork.org/news/insurers-face-scrutiny-as-payout-complaints-soar" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Insurers face scrutiny as payout complaints soar</a></h4>
+              <p class="mt-2 text-lg leading-relaxed text-ink-soft">What happens when policyholders struggle to get paid? I reported on the regulator’s plans to check whether insurers were setting aside enough money to meet claims.</p>
+            </li>
+            <li class="py-6">
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Profile <span aria-hidden="true">·</span> <time datetime="2026-12-18">18 December 2026</time></p>
+              <h4 class="mt-2 font-serif text-2xl font-semibold leading-tight"><a href="https://thenarrativenetwork.org/news/farai-mteliso-and-the-quest-for-digital-sovereignty" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Farai Mteliso and the quest for digital sovereignty</a></h4>
+              <p class="mt-2 text-lg leading-relaxed text-ink-soft">In this profile, Zimbabwean scholar Farai Mteliso explains why he wants the country to build more of the technology it relies on.</p>
+            </li>
+            <li class="py-6">
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Column, Seriously Speaking <span aria-hidden="true">·</span> <time datetime="2026-12-20">20 December 2026</time></p>
+              <h4 class="mt-2 font-serif text-2xl font-semibold leading-tight"><a href="https://thenarrativenetwork.org/news/it-was-only-a-typing-error" target="_blank" rel="noopener" class="hover:text-accent transition-colors">It was only a typing error</a></h4>
+              <p class="mt-2 text-lg leading-relaxed text-ink-soft">In Seriously Speaking, my satirical column, I explore what a few extra zeroes can do to the cost of a Christmas hamper.</p>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Children's Voices -->
+        <div id="childrens-voices" class="mt-12 grid md:grid-cols-12 gap-8 md:gap-10 border-t border-rule pt-10">
+          <div class="md:col-span-4">
+            <h3 class="font-serif text-3xl font-semibold tracking-tight">
+              <a href="https://childrensvoice.co.zw/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Children’s Voices</a>
+            </h3>
+            <p class="mt-1 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Founder and editor</p>
+            <div class="mt-5 space-y-4 text-lg leading-relaxed text-ink-soft">
+              <p>I founded Children’s Voices to report on the lives of children in Zimbabwe. We cover their safety, education and health, as well as their interests and talents. I’m particularly interested in how children with disabilities experience school and how children navigate life online.</p>
             </div>
-            <div>
-              <dt class="text-xs uppercase tracking-[0.15em] text-ink-mute mb-1">Published in</dt>
-              <dd class="text-ink">The Zimbabwe Independent, NewsDay, The African Reviewer, 263Chat, ZimSeen</dd>
-            </div>
-            <div>
-              <dt class="text-xs uppercase tracking-[0.15em] text-ink-mute mb-1">Teaching</dt>
-              <dd class="text-ink">Mass Communication Research, International Affairs</dd>
-            </div>
-          </dl>
+          </div>
+          <ul class="md:col-span-8 divide-y divide-rule border-y border-rule">
+            <li class="py-6">
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Feature <span aria-hidden="true">·</span> <time datetime="2025-08-15">15 August 2025</time></p>
+              <h4 class="mt-2 font-serif text-2xl font-semibold leading-tight"><a href="https://childrensvoice.co.zw/2025/08/15/the-hidden-dangers-of-school-transport-in-zimbabwe/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">The hidden dangers of school transport in Zimbabwe</a></h4>
+              <p class="mt-2 text-lg leading-relaxed text-ink-soft">I followed the morning school run in Rydaleridge Park to examine the risks children face on the journey to class.</p>
+            </li>
+            <li class="py-6">
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">News <span aria-hidden="true">·</span> <time datetime="2026-03-05">5 March 2026</time></p>
+              <h4 class="mt-2 font-serif text-2xl font-semibold leading-tight"><a href="https://childrensvoice.co.zw/2026/03/05/child-with-disabilities-faces-eviction-school-exclusion-in-zimbabwe/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Child with disabilities faces eviction, school exclusion in Zimbabwe</a></h4>
+              <p class="mt-2 text-lg leading-relaxed text-ink-soft">When a father lost his job, his family faced two immediate questions. Could they keep their home, and could his daughter stay in a school that met her needs?</p>
+            </li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <!-- ============================== SELECTED WORK ============================== -->
+    <!-- ============================== WHAT HAPPENED NEXT ============================== -->
+    <section id="follow-ups" class="border-t border-rule bg-paper-deep" aria-labelledby="follow-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">After publication</p>
+        <h2 id="follow-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">What happened next</h2>
+        <p class="mt-6 text-lg sm:text-xl leading-relaxed text-ink-soft max-w-3xl">Sometimes readers ask how they can help someone I’ve written about. I’ve helped put people offering support in touch with families who need it. I also go back to find out what reached the family and what remains unresolved.</p>
+
+        <div class="mt-12 grid md:grid-cols-2 gap-10 md:gap-12">
+          <article id="follow-up-warwick" class="border-t-2 border-accent pt-6">
+            <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">The Narrative Network <span aria-hidden="true">·</span> <time datetime="2026-11-19">19 November 2026</time></p>
+            <h3 class="mt-2 font-serif text-3xl font-semibold leading-tight">A schoolgirl returns to class</h3>
+            <div class="mt-4 space-y-4 text-lg leading-relaxed text-ink-soft">
+              <p>When demolitions at Warwick Farm left a family sleeping by the roadside, their ten-year-old daughter stopped going to school.</p>
+              <p>Viewers who watched our documentary <em>Voices from Warwick</em> and clips on Facebook sent the family about US$130. The family moved into a two-room cabin in Whitecliff, and the girl went back to class to sit her end-of-year exams.</p>
+              <p>When I checked back, two viewers had offered to help with school fees. The family had received cash, but the fees were still pledges.</p>
+            </div>
+            <a href="https://thenarrativenetwork.org/news/girl-displaced-by-warwick-farm-demolitions-returns-to-school" target="_blank" rel="noopener" class="mt-5 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read my report on the family’s return to shelter <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article id="follow-up-tapiwa" class="border-t-2 border-accent pt-6">
+            <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">263Chat <span aria-hidden="true">·</span> Follow-up</p>
+            <h3 class="mt-2 font-serif text-3xl font-semibold leading-tight">School debt cleared, medical questions unanswered</h3>
+            <div class="mt-4 space-y-4 text-lg leading-relaxed text-ink-soft">
+              <p>After I wrote about a boy whose medical care had been repeatedly interrupted, readers cleared his school debt and offered financial support.</p>
+              <p>An organisation offered to help him return to specialist care. For his mother, the question was whether her son would finally get the medical answers she had spent years seeking.</p>
+            </div>
+            <a href="https://www.263chat.com/help-came-for-tapiwa-but-the-search-for-medical-answers-is-only-beginning/" target="_blank" rel="noopener" class="mt-5 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read my follow-up for 263Chat <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== SELECTED REPORTING ============================== -->
     <section id="work" class="border-t border-rule" aria-labelledby="work-heading">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
         <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10">
           <div>
-            <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Portfolio</p>
-            <h2 id="work-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">Selected Work</h2>
+            <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Earlier work</p>
+            <h2 id="work-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">Selected reporting</h2>
           </div>
 
-          <div role="tablist" aria-label="Filter work by beat" class="flex flex-wrap gap-x-6 gap-y-2 font-sans text-sm border-b border-rule lg:border-0">
-            <button role="tab" aria-selected="true"  data-filter="all"            class="tab pb-2 border-b-2 border-accent text-ink font-semibold">All</button>
-            <button role="tab" aria-selected="false" data-filter="health"         class="tab pb-2 border-b-2 border-transparent text-ink-mute hover:text-ink">Health</button>
-            <button role="tab" aria-selected="false" data-filter="rights"         class="tab pb-2 border-b-2 border-transparent text-ink-mute hover:text-ink">Rights &amp; Statelessness</button>
-            <button role="tab" aria-selected="false" data-filter="accountability" class="tab pb-2 border-b-2 border-transparent text-ink-mute hover:text-ink">Accountability</button>
-            <button role="tab" aria-selected="false" data-filter="research"       class="tab pb-2 border-b-2 border-transparent text-ink-mute hover:text-ink">Research</button>
-            <button role="tab" aria-selected="false" data-filter="books"          class="tab pb-2 border-b-2 border-transparent text-ink-mute hover:text-ink">Books</button>
+          <div role="tablist" aria-label="Filter stories by topic" class="flex flex-wrap gap-x-6 gap-y-2 font-sans text-sm border-b border-rule lg:border-0">
+            <button type="button" role="tab" aria-selected="true"  data-filter="all"            class="tab pb-2 border-b-2 border-accent text-ink font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">All</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="health"         class="tab pb-2 border-b-2 border-transparent text-ink-mute hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Health</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="children"       class="tab pb-2 border-b-2 border-transparent text-ink-mute hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Children</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="citizenship"    class="tab pb-2 border-b-2 border-transparent text-ink-mute hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Citizenship</button>
+            <button type="button" role="tab" aria-selected="false" data-filter="accountability" class="tab pb-2 border-b-2 border-transparent text-ink-mute hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">Accountability</button>
           </div>
         </div>
 
         <!--
           To add a story: copy an <article class="clip"> block and set data-category to
-          health | rights | accountability | research | books.
-          Stories without a known web link have no "Read Story" button; add one by copying
-          the <div class="mt-5 ..."> link row from another story. For an archived copy, add:
-          <a href="clips/your-file.pdf" class="text-xs text-ink-mute hover:text-ink underline underline-offset-4">Archived PDF</a>
+          health | children | citizenship | accountability.
+          The heading is a short display title; "Published as" keeps the outlet's original headline.
         -->
-        <div id="clips" class="divide-y divide-rule border-t border-b border-rule">
+        <div id="clips" class="collapsed divide-y divide-rule border-t border-b border-rule">
 
-          <!-- ---------- Health ---------- -->
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="health">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Health</p>
-              <p class="text-ink font-medium">The African Reviewer</p>
-              <p><time datetime="2024-12-19">December 19, 2024</time></p>
-            </div>
+          <!-- ---------- Health and insurance ---------- -->
+          <article class="clip py-9 grid md:grid-cols-12 gap-3 md:gap-8" data-category="health">
+            <p class="md:col-span-3 font-sans text-xs font-semibold uppercase tracking-[0.15em] text-accent">Health and insurance</p>
             <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://africanreviewer.com/exclusionary-practices-in-zimbabwes-health-insurance-system/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Exclusionary Practices in Zimbabwe’s Health Insurance System</a>
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">The African Reviewer <span aria-hidden="true">·</span> Feature <span aria-hidden="true">·</span> <time datetime="2024-12-19">19 December 2024</time></p>
+              <h3 class="mt-2 font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
+                <a href="https://africanreviewer.com/exclusionary-practices-in-zimbabwes-health-insurance-system/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Who can afford health insurance?</a>
               </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Feature <span aria-hidden="true">/</span> Health Policy</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">Across Zimbabwe, millions of citizens, particularly the elderly and marginalised, find themselves shut out of the health insurance system. The piece examines how age rules and high premiums keep cover out of reach.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://africanreviewer.com/exclusionary-practices-in-zimbabwes-health-insurance-system/" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Story <span aria-hidden="true">↗</span></a>
-              </div>
+              <p class="mt-3 text-lg leading-relaxed text-ink-soft max-w-2xl">Age limits can rule people out of medical cover. For others, the deciding factor is whether they can keep up with the premiums.</p>
+              <p class="mt-3 font-sans text-xs text-ink-mute">Published as “Exclusionary Practices in Zimbabwe’s Health Insurance System”</p>
+              <a href="https://africanreviewer.com/exclusionary-practices-in-zimbabwes-health-insurance-system/" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the story <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="health">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Health</p>
-              <p class="text-ink font-medium">The Zimbabwe Independent</p>
-              <p><time datetime="2024-08-30">August 30, 2024</time></p>
-            </div>
+          <article class="clip py-9 grid md:grid-cols-12 gap-3 md:gap-8" data-category="health">
+            <p class="md:col-span-3 font-sans text-xs font-semibold uppercase tracking-[0.15em] text-accent">Health and insurance</p>
             <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://www.newsday.co.zw/theindependent/local-news/article/200031628/silent-grief-untold-struggles-of-men-who-lose-wives-during-childbirth" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Silent grief: Untold struggles of men who lose wives during childbirth</a>
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">The Zimbabwe Independent <span aria-hidden="true">·</span> Feature <span aria-hidden="true">·</span> <time datetime="2024-08-30">30 August 2024</time></p>
+              <h3 class="mt-2 font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
+                <a href="https://www.newsday.co.zw/theindependent/local-news/article/200031628/silent-grief-untold-struggles-of-men-who-lose-wives-during-childbirth" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Fathers grieving after childbirth</a>
               </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Feature <span aria-hidden="true">/</span> Maternal Health</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">Maternal mortality is usually counted in the women lost. This feature turns to the husbands left behind: men raising children alone while carrying a grief they are often told not to show.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://www.newsday.co.zw/theindependent/local-news/article/200031628/silent-grief-untold-struggles-of-men-who-lose-wives-during-childbirth" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Story <span aria-hidden="true">↗</span></a>
-              </div>
+              <p class="mt-3 text-lg leading-relaxed text-ink-soft max-w-2xl">Men whose wives died in childbirth describe raising children while grieving for the person they expected to share that work with.</p>
+              <p class="mt-3 font-sans text-xs text-ink-mute">Published as “Silent grief: Untold struggles of men who lose wives during childbirth”</p>
+              <a href="https://www.newsday.co.zw/theindependent/local-news/article/200031628/silent-grief-untold-struggles-of-men-who-lose-wives-during-childbirth" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the story <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="health">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Health</p>
-              <p class="text-ink font-medium">NewsDay</p>
-              <p><time datetime="2023-11-23">November 23, 2023</time></p>
-            </div>
+          <article class="clip py-9 grid md:grid-cols-12 gap-3 md:gap-8" data-category="health">
+            <p class="md:col-span-3 font-sans text-xs font-semibold uppercase tracking-[0.15em] text-accent">Health and insurance</p>
             <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://www.newsday.co.zw/local-news/article/200019891/through-lifes-thorns-a-mental-patients-heartbreaking-battle-against-illness" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Through life’s thorns: A mental patient’s heartbreaking battle against illness</a>
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">NewsDay <span aria-hidden="true">·</span> Feature <span aria-hidden="true">·</span> <time datetime="2023-11-23">23 November 2023</time></p>
+              <h3 class="mt-2 font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
+                <a href="https://www.newsday.co.zw/local-news/article/200019891/through-lifes-thorns-a-mental-patients-heartbreaking-battle-against-illness" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Living with mental illness</a>
               </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Feature <span aria-hidden="true">/</span> Mental Health</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">A close, human portrait of one woman’s long battle with mental illness in Zimbabwe.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://www.newsday.co.zw/local-news/article/200019891/through-lifes-thorns-a-mental-patients-heartbreaking-battle-against-illness" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Story <span aria-hidden="true">↗</span></a>
-              </div>
+              <p class="mt-3 text-lg leading-relaxed text-ink-soft max-w-2xl">When neighbours brought a woman living with mental illness home to her widowed mother, the family faced the challenge of caring for her.</p>
+              <a href="https://www.newsday.co.zw/local-news/article/200019891/through-lifes-thorns-a-mental-patients-heartbreaking-battle-against-illness" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the story <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <!-- ---------- Rights & Statelessness ---------- -->
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="rights">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Rights</p>
-              <p class="text-ink font-medium">NewsDay</p>
-              <p><time datetime="2024-12-27">December 27, 2024</time></p>
-            </div>
+          <!-- ---------- Children's rights and citizenship ---------- -->
+          <article class="clip py-9 grid md:grid-cols-12 gap-3 md:gap-8" data-category="children">
+            <p class="md:col-span-3 font-sans text-xs font-semibold uppercase tracking-[0.15em] text-accent">Children’s rights</p>
             <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://www.newsday.co.zw/opinion-analysis/article/200036437/children-bear-the-brunt-of-poverty-as-rights-are-compromised" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Children bear the brunt of poverty as rights are compromised</a>
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">NewsDay <span aria-hidden="true">·</span> Opinion <span aria-hidden="true">·</span> <time datetime="2024-12-27">27 December 2024</time></p>
+              <h3 class="mt-2 font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
+                <a href="https://www.newsday.co.zw/opinion-analysis/article/200036437/children-bear-the-brunt-of-poverty-as-rights-are-compromised" target="_blank" rel="noopener" class="hover:text-accent transition-colors">What poverty costs children</a>
               </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Opinion &amp; Analysis <span aria-hidden="true">/</span> Children’s Rights</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">How poverty is eroding the rights of Zimbabwe’s children, the beat at the heart of his platform, Children’s Voices.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://www.newsday.co.zw/opinion-analysis/article/200036437/children-bear-the-brunt-of-poverty-as-rights-are-compromised" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Story <span aria-hidden="true">↗</span></a>
-              </div>
+              <p class="mt-3 text-lg leading-relaxed text-ink-soft max-w-2xl">I examine how the choices families have to make when money runs short affect children’s rights to education, food and care.</p>
+              <p class="mt-3 font-sans text-xs text-ink-mute">Published as “Children bear the brunt of poverty as rights are compromised”. Also published on Children’s Voices.</p>
+              <a href="https://www.newsday.co.zw/opinion-analysis/article/200036437/children-bear-the-brunt-of-poverty-as-rights-are-compromised" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the story <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="rights">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Statelessness</p>
-              <p class="text-ink font-medium">The Zimbabwe Independent</p>
-              <p><time datetime="2024-08-16">August 16, 2024</time></p>
-            </div>
+          <article class="clip py-9 grid md:grid-cols-12 gap-3 md:gap-8" data-category="citizenship">
+            <p class="md:col-span-3 font-sans text-xs font-semibold uppercase tracking-[0.15em] text-accent">Citizenship</p>
             <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://www.newsday.co.zw/theindependent/opinion/article/200031010/the-state-of-stateless-people-in-zim" target="_blank" rel="noopener" class="hover:text-accent transition-colors">The state of stateless people in Zim</a>
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">The Zimbabwe Independent <span aria-hidden="true">·</span> Analysis <span aria-hidden="true">·</span> <time datetime="2024-08-16">16 August 2024</time></p>
+              <h3 class="mt-2 font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
+                <a href="https://www.newsday.co.zw/theindependent/opinion/article/200031010/the-state-of-stateless-people-in-zim" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Born in Zimbabwe, struggling to prove citizenship</a>
               </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Analysis <span aria-hidden="true">/</span> Citizenship</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">Descendants of migrant workers brought from Malawi, Mozambique and Zambia in the colonial era still struggle to prove they are Zimbabwean. The piece sets out what statelessness costs them: education, healthcare and work.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://www.newsday.co.zw/theindependent/opinion/article/200031010/the-state-of-stateless-people-in-zim" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Story <span aria-hidden="true">↗</span></a>
-              </div>
+              <p class="mt-3 text-lg leading-relaxed text-ink-soft max-w-2xl">Descendants of migrant workers from neighbouring countries describe the obstacles they face when they try to study, find work or get medical care.</p>
+              <p class="mt-3 font-sans text-xs text-ink-mute">Published as “The state of stateless people in Zim”</p>
+              <a href="https://www.newsday.co.zw/theindependent/opinion/article/200031010/the-state-of-stateless-people-in-zim" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the story <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="rights">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Statelessness</p>
-              <p class="text-ink font-medium">The African Reviewer</p>
-              <p><time datetime="2024-07-31">July 31, 2024</time></p>
-            </div>
+          <article class="clip py-9 grid md:grid-cols-12 gap-3 md:gap-8" data-category="citizenship">
+            <p class="md:col-span-3 font-sans text-xs font-semibold uppercase tracking-[0.15em] text-accent">Citizenship</p>
             <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://africanreviewer.com/stateless-and-uninsured-the-challenges-of-identity-and-insurance-access-in-zimbabwe/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Stateless and Uninsured: The Challenges of Identity and Insurance Access in Zimbabwe</a>
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">The African Reviewer <span aria-hidden="true">·</span> Feature <span aria-hidden="true">·</span> <time datetime="2024-07-31">31 July 2024</time></p>
+              <h3 class="mt-2 font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
+                <a href="https://africanreviewer.com/stateless-and-uninsured-the-challenges-of-identity-and-insurance-access-in-zimbabwe/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">When proof of identity stands between you and insurance</a>
               </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Feature <span aria-hidden="true">/</span> Profile</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">Nomsa Kadereka, 20, was born in Zimbabwe to Mozambican parents but is recognised by neither country. Without papers she is also shut out of insurance, leaving her exposed to every accident and illness.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://africanreviewer.com/stateless-and-uninsured-the-challenges-of-identity-and-insurance-access-in-zimbabwe/" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Story <span aria-hidden="true">↗</span></a>
-              </div>
+              <p class="mt-3 text-lg leading-relaxed text-ink-soft max-w-2xl">For a young woman born in Zimbabwe to Mozambican parents, the first obstacle to getting insurance is a document she cannot produce.</p>
+              <p class="mt-3 font-sans text-xs text-ink-mute">Published as “Stateless and Uninsured: The Challenges of Identity and Insurance Access in Zimbabwe”</p>
+              <a href="https://africanreviewer.com/stateless-and-uninsured-the-challenges-of-identity-and-insurance-access-in-zimbabwe/" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the story <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <!-- ---------- Accountability ---------- -->
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="accountability">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Accountability</p>
-              <p class="text-ink font-medium">The Zimbabwe Independent</p>
-              <p><time datetime="2025-01-10">January 10, 2025</time></p>
-            </div>
+          <!-- ---------- Accountability and the courts ---------- -->
+          <article class="clip py-9 grid md:grid-cols-12 gap-3 md:gap-8" data-category="accountability">
+            <p class="md:col-span-3 font-sans text-xs font-semibold uppercase tracking-[0.15em] text-accent">Accountability</p>
             <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://theindependent.co.zw/local-news/article/200036797/forgery-rap-sparks-fresh-legal-war-in-us48m-pfugari-estate" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Forgery rap sparks fresh legal war in US$48m Pfugari estate</a>
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">The Zimbabwe Independent <span aria-hidden="true">·</span> News <span aria-hidden="true">·</span> <time datetime="2025-01-10">10 January 2025</time></p>
+              <h3 class="mt-2 font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
+                <a href="https://theindependent.co.zw/local-news/article/200036797/forgery-rap-sparks-fresh-legal-war-in-us48m-pfugari-estate" target="_blank" rel="noopener" class="hover:text-accent transition-colors">The dispute over the Pfugari estate</a>
               </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">News <span aria-hidden="true">/</span> Courts</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">A forgery allegation reopens the fight over the estate of the late property tycoon Edward “Pfugari” Nyanyiwa. The story follows the court papers at the centre of a long-running family dispute.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://theindependent.co.zw/local-news/article/200036797/forgery-rap-sparks-fresh-legal-war-in-us48m-pfugari-estate" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Story <span aria-hidden="true">↗</span></a>
-              </div>
+              <p class="mt-3 text-lg leading-relaxed text-ink-soft max-w-2xl">Court papers set out an allegation of forgery in a family dispute over an estate valued at US$48 million.</p>
+              <p class="mt-3 font-sans text-xs text-ink-mute">Published as “Forgery rap sparks fresh legal war in US$48m Pfugari estate”</p>
+              <a href="https://theindependent.co.zw/local-news/article/200036797/forgery-rap-sparks-fresh-legal-war-in-us48m-pfugari-estate" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the story <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="accountability">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Accountability</p>
-              <p class="text-ink font-medium">The African Reviewer</p>
-              <p><time datetime="2024-12-13">December 13, 2024</time></p>
-            </div>
+          <article class="clip py-9 grid md:grid-cols-12 gap-3 md:gap-8" data-category="accountability">
+            <p class="md:col-span-3 font-sans text-xs font-semibold uppercase tracking-[0.15em] text-accent">Accountability</p>
             <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://africanreviewer.com/counterfeit-tyres-a-deadly-gamble-on-zimbabwes-roads/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Counterfeit Tyres: A Deadly Gamble on Zimbabwe’s Roads</a>
+              <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">The African Reviewer <span aria-hidden="true">·</span> Feature <span aria-hidden="true">·</span> <time datetime="2024-12-13">13 December 2024</time></p>
+              <h3 class="mt-2 font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
+                <a href="https://africanreviewer.com/counterfeit-tyres-a-deadly-gamble-on-zimbabwes-roads/" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Counterfeit tyres on Zimbabwe’s roads</a>
               </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Feature <span aria-hidden="true">/</span> Road Safety</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">It opens with Tatenda Sibanda, 25, and Lydia Nyoni, 40, setting out on what began as an ordinary Tuesday journey. From there it examines the counterfeit tyres putting lives at risk on Zimbabwe’s roads.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://africanreviewer.com/counterfeit-tyres-a-deadly-gamble-on-zimbabwes-roads/" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Story <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="accountability">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Exclusive</p>
-              <p class="text-ink font-medium">ZimSeen</p>
-              <p><time datetime="2022-03-09">March 9, 2022</time></p>
-            </div>
-            <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">Mugabe’s Secret Wartime Son Revealed</h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Front-page exclusive</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">A front-page exclusive on a man said to be Robert Mugabe’s son from the liberation war years.</p>
-            </div>
-          </article>
-
-          <!-- ---------- Books ---------- -->
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="books">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Author</p>
-              <p class="text-ink font-medium">Royalty Books</p>
-              <p><time datetime="2018">2018</time></p>
-            </div>
-            <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">Bleeding Hearts</h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Book <span aria-hidden="true">/</span> Author</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">His first book: a guide to dating and relationships for young people that also explores the pain of heartbreak.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://www.herald.co.zw/book-plays-modern-aunt-for-youths/" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Review <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="books">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Editor</p>
-              <p class="text-ink font-medium">Esteem Communications</p>
-              <p><time datetime="2019">2019</time></p>
-            </div>
-            <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">The Cactus Creed</h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Book <span aria-hidden="true">/</span> Editor <span aria-hidden="true">/</span> by Tafadzwa Ruwambara</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">A book about hope and endurance, and one of several notable titles Tendai has edited.</p>
-            </div>
-          </article>
-
-          <!-- ---------- Research ---------- -->
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="research">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Research</p>
-              <p class="text-ink font-medium">Langaa RPCIG</p>
-              <p><time datetime="2023-11">November 2023</time></p>
-            </div>
-            <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://www.researchgate.net/publication/375800915_Depictions_of_the_Ukraine-Russia_Conflict_in_the_Zimbabwean_Press_A_Frame_Analysis_of_The_Sunday_Mail_and_the_Zimbabwe_Independent_Newspapers" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Depictions of the Ukraine–Russia Conflict in the Zimbabwean Press: A Frame Analysis of The Sunday Mail and the Zimbabwe Independent</a>
-              </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Academic publication <span aria-hidden="true">/</span> Frame Analysis</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">A frame analysis of how two Zimbabwean newspapers, the state-owned Sunday Mail and the privately owned Zimbabwe Independent, covered the war in Ukraine.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://www.researchgate.net/publication/375800915_Depictions_of_the_Ukraine-Russia_Conflict_in_the_Zimbabwean_Press_A_Frame_Analysis_of_The_Sunday_Mail_and_the_Zimbabwe_Independent_Newspapers" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Paper <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="research">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Research</p>
-              <p class="text-ink font-medium">Palgrave Macmillan</p>
-              <p><time datetime="2023-03">March 2023</time></p>
-            </div>
-            <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://www.researchgate.net/publication/368956331_Converged_Radio_Youth_and_Participatory_Politics_in_Harare_Zimbabwe" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Converged Radio, Youth, and Participatory Politics in Harare, Zimbabwe</a>
-              </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Book chapter, pp. 15–35 <span aria-hidden="true">/</span> with Lazarus Sauti</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">Published in <em>Converged Radio, Youth and Urbanity in Africa</em>, the chapter analyses how converged radio on stations such as Power FM, Star FM and ZiFM Stereo shapes young people’s political participation in Harare.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://www.researchgate.net/publication/368956331_Converged_Radio_Youth_and_Participatory_Politics_in_Harare_Zimbabwe" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Chapter <span aria-hidden="true">↗</span></a>
-              </div>
-            </div>
-          </article>
-
-          <article class="clip py-10 grid md:grid-cols-12 gap-4 md:gap-8" data-category="research">
-            <div class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute space-y-1">
-              <p class="text-accent font-semibold">Research</p>
-              <p class="text-ink font-medium">University of Zimbabwe</p>
-              <p><time datetime="2020">2020</time></p>
-            </div>
-            <div class="md:col-span-9">
-              <h3 class="font-serif text-2xl sm:text-[1.75rem] font-semibold leading-tight tracking-tight">
-                <a href="https://www.academia.edu/50317306/AN_ANALYSIS_OF_THE_ROLE_OF_SOCIAL_MEDIA_IN_INFLUENCING_OFFLINE_POLITICAL_ACTIVISM_A_CASE_STUDY_OF_THE_JANUARY_2019_PROTESTS_IN_HARARE_ZIMBABWE" target="_blank" rel="noopener" class="hover:text-accent transition-colors">An Analysis of the Role of Social Media in Influencing Offline Political Activism: A Case Study of the January 2019 Protests in Harare</a>
-              </h3>
-              <p class="mt-3 font-sans text-xs text-ink-mute">Dissertation</p>
-              <p class="mt-4 text-lg leading-relaxed text-ink-soft max-w-2xl">A case study of how social media fed offline political activism during the January 2019 protests in Harare.</p>
-              <div class="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 font-sans text-sm">
-                <a href="https://www.academia.edu/50317306/AN_ANALYSIS_OF_THE_ROLE_OF_SOCIAL_MEDIA_IN_INFLUENCING_OFFLINE_POLITICAL_ACTIVISM_A_CASE_STUDY_OF_THE_JANUARY_2019_PROTESTS_IN_HARARE_ZIMBABWE" target="_blank" rel="noopener" class="font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read Dissertation <span aria-hidden="true">↗</span></a>
-              </div>
+              <p class="mt-3 text-lg leading-relaxed text-ink-soft max-w-2xl">I examine the risks drivers and passengers face when counterfeit tyres enter the market.</p>
+              <p class="mt-3 font-sans text-xs text-ink-mute">Published as “Counterfeit Tyres: A Deadly Gamble on Zimbabwe’s Roads”</p>
+              <a href="https://africanreviewer.com/counterfeit-tyres-a-deadly-gamble-on-zimbabwes-roads/" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the story <span aria-hidden="true">↗</span></a>
             </div>
           </article>
 
         </div>
+        <button type="button" id="show-all" class="sm:hidden mt-6 w-full border border-ink/80 px-5 py-3 font-sans text-sm hover:border-accent hover:text-accent transition-colors">Show all stories</button>
       </div>
     </section>
 
-    <!-- ============================== FROM THE FIELD ============================== -->
-    <section id="field" class="border-t border-rule bg-paper-deep" aria-labelledby="field-heading">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
-        <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Photography</p>
-        <h2 id="field-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight mb-10">From the Field</h2>
+    <!-- ============================== ABOUT ============================== -->
+    <section id="about" class="border-t border-rule" aria-labelledby="about-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid md:grid-cols-12 gap-10 md:gap-14">
+        <div class="md:col-span-5">
+          <figure class="md:sticky md:top-24">
+            <div class="border border-ink/10 p-2 sm:p-3 bg-white">
+              <div class="aspect-[4/5] bg-rule overflow-hidden">
+                <img src="images/headshot.jpg" alt="Tendai Makaripe in a grey three-piece suit, glasses and bow tie" width="851" height="1280" loading="lazy" class="w-full h-full object-cover object-top" />
+              </div>
+            </div>
+            <figcaption class="mt-3 text-sm italic text-ink-mute">Tendai Makaripe at the Insurance and Pensions Media Awards.</figcaption>
+          </figure>
+        </div>
 
-        <!--
-          To add a photo: put the file in images/ and copy one <figure> block below.
-          Photos are cropped to 4:3. For a tall photo, use object-top so faces stay in frame.
-          Captions go in <figcaption>; add a credit with
-          <span class="not-italic font-sans text-xs text-ink-mute">Photo: Name</span>
-        -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-10">
-          <figure>
-            <div class="aspect-[4/3] bg-rule overflow-hidden">
-              <img src="images/cert-njama-2026-yasser-arafat.jpg" alt="Certificate of award naming Tendai Makaripe the 2025–2026 NJAMA Yasser Arafat Journalist of the Year" width="1400" height="1059" loading="lazy" class="w-full h-full object-cover" />
+        <div class="md:col-span-7">
+          <h2 id="about-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight mb-8">About me</h2>
+
+          <div class="max-w-[38rem] text-[1.1875rem] sm:text-xl leading-[1.7] text-ink-soft space-y-6">
+            <p>I began working as a journalist in 2013. I’ve written for The Financial Gazette, The Zimbabwe Independent, The Standard, NewsDay, 263Chat and The Southern Times, among other publications.</p>
+            <p>A question that runs through my reporting is who gets left out. I’ve spoken to people born in Zimbabwe who struggle to prove their citizenship and to families who discover the limits of their insurance when they need to make a claim.</p>
+            <p>I also teach journalism and research methods. My work with fellow researchers explores how radio, newspapers and music shape political debate in Zimbabwe and how journalists cover conflict elsewhere in Africa and beyond.</p>
+          </div>
+
+          <div class="mt-10 pt-8 border-t border-rule">
+            <h3 class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute mb-4">Qualifications</h3>
+            <ul class="space-y-3 text-lg text-ink">
+              <li>MSc in Politics and International Relations, University of Zimbabwe, 2022</li>
+              <li>BSc in Political Science, University of Zimbabwe</li>
+              <li>Diploma in Journalism and Communication, Christian College of Southern Africa</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== TEACHING ============================== -->
+    <section id="teaching" class="border-t border-rule bg-paper-deep" aria-labelledby="teaching-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Beyond the byline</p>
+        <h2 id="teaching-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">Teaching and editing</h2>
+        <div class="mt-10 grid md:grid-cols-2 gap-10 md:gap-14">
+          <div>
+            <h3 class="font-serif text-2xl font-semibold">Teaching and media training</h3>
+            <div class="mt-4 space-y-4 text-lg leading-relaxed text-ink-soft">
+              <p>I’ve taught at the Christian College of Southern Africa and Zimpapers Training Institute. My subjects include mass communication research, international affairs and diplomacy, sociology of the media and writing for radio.</p>
+              <p>I work with students on turning a broad interest into a research question, choosing a method and explaining what the evidence supports. I also examine students’ work and guide dissertation writers.</p>
             </div>
-            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">His certificate as 2025–2026 Yasser Arafat Journalist of the Year, the second time he has won the award.</figcaption>
-          </figure>
-          <figure>
-            <div class="aspect-[4/3] bg-rule overflow-hidden">
-              <img src="images/cert-njama-2026-environment.jpg" alt="Certificate of award naming Tendai Makaripe the 2025–2026 NJAMA Environment Journalist of the Year" width="1400" height="741" loading="lazy" class="w-full h-full object-cover" />
+          </div>
+          <div>
+            <h3 class="font-serif text-2xl font-semibold">Earlier editorial and production work</h3>
+            <div class="mt-4 space-y-4 text-lg leading-relaxed text-ink-soft">
+              <p>I’ve worked as editor of Inspired Africa and features editor at Mased Media. My experience also includes producing and presenting programmes, editing non-fiction and working with reporters on stories for print and digital audiences.</p>
             </div>
-            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">His certificate as 2025–2026 Environment Journalist of the Year.</figcaption>
-          </figure>
-          <figure>
-            <div class="aspect-[4/3] bg-rule overflow-hidden">
-              <img src="images/njama-2025-certificate.jpg" alt="Tendai Makaripe holding his Environment Journalist of the Year certificate on stage between two presenters at the NJAMA Awards" width="1400" height="933" loading="lazy" class="w-full h-full object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== RESEARCH ============================== -->
+    <section id="research" class="border-t border-rule" aria-labelledby="research-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Research</p>
+        <h2 id="research-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">Selected research</h2>
+        <p class="mt-6 text-lg sm:text-xl leading-relaxed text-ink-soft max-w-3xl">I study how the media cover conflict and how people take part in political debate. My co-authors and I have examined newspapers, radio stations, online magazines and political songs.</p>
+        <div class="mt-5 flex flex-wrap gap-x-6 gap-y-2 font-sans text-sm">
+          <a href="https://orcid.org/0000-0003-2165-7717" target="_blank" rel="noopener" class="text-ink-soft hover:text-ink underline underline-offset-4">ORCID <span aria-hidden="true">↗</span></a>
+          <a href="https://www.researchgate.net/profile/Tendai-Makaripe" target="_blank" rel="noopener" class="text-ink-soft hover:text-ink underline underline-offset-4">ResearchGate <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <ol class="mt-10 divide-y divide-rule border-y border-rule">
+          <li class="py-7 grid md:grid-cols-12 gap-3 md:gap-8">
+            <p class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Book chapter <span aria-hidden="true">·</span> 2024</p>
+            <div class="md:col-span-9">
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold leading-snug"><a href="https://www.researchgate.net/publication/379294595_Mediating_Peace_or_Escalating_Violence_Examining_newafricanmagazinecom%27s_Representation_of_Violent_Conflicts_in_Africa" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Mediating Peace or Escalating Violence? Examining newafricanmagazine.com’s Representation of Violent Conflicts in Africa</a></h3>
+              <p class="mt-2 text-base sm:text-lg text-ink-soft">Lazarus Sauti and Tendai Makaripe (2024). In <em>Engagement of Africa in Conflict Dynamics and Peace Architectures</em>, pp. 351–371.</p>
+              <a href="https://www.researchgate.net/publication/379294595_Mediating_Peace_or_Escalating_Violence_Examining_newafricanmagazinecom%27s_Representation_of_Violent_Conflicts_in_Africa" target="_blank" rel="noopener" class="mt-3 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the chapter <span aria-hidden="true">↗</span></a>
             </div>
-            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Receiving Environment Journalist of the Year at the 2025–2026 National Journalism and Media Awards (NJAMA), hosted by the Zimbabwe Union of Journalists.</figcaption>
-          </figure>
-          <figure>
-            <div class="aspect-[4/3] bg-rule overflow-hidden">
-              <img src="images/njama-2025-applause.jpg" alt="Tendai Makaripe smiling with his certificate as a presenter applauds at the NJAMA Awards" width="1400" height="1050" loading="lazy" class="w-full h-full object-cover" />
+          </li>
+          <li class="py-7 grid md:grid-cols-12 gap-3 md:gap-8">
+            <p class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Book chapter <span aria-hidden="true">·</span> 2023</p>
+            <div class="md:col-span-9">
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold leading-snug"><a href="https://doi.org/10.4324/9781003425861-7" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Experiences of Media Workers During the COVID-19 Crisis</a></h3>
+              <p class="mt-2 text-base sm:text-lg text-ink-soft">Tendai Makaripe and Lazarus Sauti (2023). In <em>COVID-19 and Psychological Distress in Africa</em>, pp. 72–85. We examine how the pandemic affected people working in the media.</p>
+              <a href="https://doi.org/10.4324/9781003425861-7" target="_blank" rel="noopener" class="mt-3 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the chapter <span aria-hidden="true">↗</span></a>
             </div>
-            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Applause as he receives Yasser Arafat Journalist of the Year at the 2025–2026 NJAMA Awards. <span class="not-italic font-sans text-xs text-ink-mute">Photo via @palestineinzimbab on TikTok</span></figcaption>
-          </figure>
-          <figure>
-            <div class="aspect-[4/3] bg-rule overflow-hidden">
-              <img src="images/njama-2025-handshake.jpg" alt="Tendai Makaripe shaking hands with a presenter on the NJAMA Awards stage" width="1400" height="1050" loading="lazy" class="w-full h-full object-cover" />
+          </li>
+          <li class="py-7 grid md:grid-cols-12 gap-3 md:gap-8">
+            <p class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Book chapter <span aria-hidden="true">·</span> 2023</p>
+            <div class="md:col-span-9">
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold leading-snug"><a href="https://www.researchgate.net/publication/375800915_Depictions_of_the_Ukraine-Russia_Conflict_in_the_Zimbabwean_Press_A_Frame_Analysis_of_The_Sunday_Mail_and_the_Zimbabwe_Independent_Newspapers" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Depictions of the Ukraine-Russia Conflict in the Zimbabwean Press: A Frame Analysis of The Sunday Mail and The Zimbabwe Independent Newspapers</a></h3>
+              <p class="mt-2 text-base sm:text-lg text-ink-soft">With Lazarus Sauti and Wellington Gadzikwa (2023). We compare how two Zimbabwean newspapers presented the war to their readers.</p>
+              <a href="https://www.researchgate.net/publication/375800915_Depictions_of_the_Ukraine-Russia_Conflict_in_the_Zimbabwean_Press_A_Frame_Analysis_of_The_Sunday_Mail_and_the_Zimbabwe_Independent_Newspapers" target="_blank" rel="noopener" class="mt-3 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the chapter <span aria-hidden="true">↗</span></a>
             </div>
-            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">A handshake on stage after winning Yasser Arafat Journalist of the Year at the 2025–2026 NJAMA Awards, themed “The Digital Frontier: Journalism, Misinformation and Public Trust”. <span class="not-italic font-sans text-xs text-ink-mute">Photo via @palestineinzimbab on TikTok</span></figcaption>
-          </figure>
-          <figure>
-            <div class="aspect-[4/3] bg-rule overflow-hidden">
-              <img src="images/ipec-award-2024.jpg" alt="Tendai Makaripe holding a certificate and trophy on stage with three award presenters" width="1080" height="727" loading="lazy" class="w-full h-full object-cover object-center" />
+          </li>
+          <li class="py-7 grid md:grid-cols-12 gap-3 md:gap-8">
+            <p class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Book chapter <span aria-hidden="true">·</span> 2023</p>
+            <div class="md:col-span-9">
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold leading-snug"><a href="https://link.springer.com/book/10.1007/978-3-031-33796-3" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Music, Deceit, and Representation of Political Actors: Navigating the Connection of Chief Hwenje’s Songs with Propaganda in Zimbabwe’s Politicised Space</a></h3>
+              <p class="mt-2 text-base sm:text-lg text-ink-soft">Lazarus Sauti, Tendai Makaripe and Wellington Gadzikwa (2023). In <em>Electoral Politics in Zimbabwe, Vol II</em>, pp. 185–200. We examine the political messages in Chief Hwenje’s music.</p>
+              <a href="https://link.springer.com/book/10.1007/978-3-031-33796-3" target="_blank" rel="noopener" class="mt-3 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the chapter <span aria-hidden="true">↗</span></a>
             </div>
-            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Receiving Inclusive Insurance Journalist of the Year at the 2024 Insurance and Pensions Media Awards.</figcaption>
-          </figure>
-          <figure>
-            <div class="aspect-[4/3] bg-rule overflow-hidden">
-              <img src="images/njama-awards.jpg" alt="Tendai Makaripe in a checked three-piece suit and bow tie at the NJAMA Awards" width="933" height="1400" loading="lazy" class="w-full h-full object-cover object-top" />
+          </li>
+          <li class="py-7 grid md:grid-cols-12 gap-3 md:gap-8">
+            <p class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Book chapter <span aria-hidden="true">·</span> 2023</p>
+            <div class="md:col-span-9">
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold leading-snug"><a href="https://doi.org/10.1007/978-3-031-19417-7_2" target="_blank" rel="noopener" class="hover:text-accent transition-colors">Converged Radio, Youth, and Participatory Politics in Harare, Zimbabwe</a></h3>
+              <p class="mt-2 text-base sm:text-lg text-ink-soft">Lazarus Sauti and Tendai Makaripe (2023). In <em>Converged Radio, Youth and Urbanity in Africa</em>, pp. 15–35. We explore how young people use radio and digital platforms to join political debate.</p>
+              <a href="https://doi.org/10.1007/978-3-031-19417-7_2" target="_blank" rel="noopener" class="mt-3 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the chapter <span aria-hidden="true">↗</span></a>
             </div>
-            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">On the red carpet at the NJAMA Awards.</figcaption>
-          </figure>
-          <figure>
-            <div class="aspect-[4/3] bg-rule overflow-hidden">
-              <img src="images/workshop.jpg" alt="Tendai Makaripe taking notes at a training session while a facilitator presents slides on nationality law" width="1080" height="719" loading="lazy" class="w-full h-full object-cover object-center" />
+          </li>
+          <li class="py-7 grid md:grid-cols-12 gap-3 md:gap-8">
+            <p class="md:col-span-3 font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Dissertation <span aria-hidden="true">·</span> University of Zimbabwe, 2020</p>
+            <div class="md:col-span-9">
+              <h3 class="font-serif text-xl sm:text-2xl font-semibold leading-snug"><a href="https://www.academia.edu/50317306/AN_ANALYSIS_OF_THE_ROLE_OF_SOCIAL_MEDIA_IN_INFLUENCING_OFFLINE_POLITICAL_ACTIVISM_A_CASE_STUDY_OF_THE_JANUARY_2019_PROTESTS_IN_HARARE_ZIMBABWE" target="_blank" rel="noopener" class="hover:text-accent transition-colors">An Analysis of the Role of Social Media in Influencing Offline Political Activism: A Case Study of the January 2019 Protests in Harare</a></h3>
+              <p class="mt-2 text-base sm:text-lg text-ink-soft">I examined the relationship between social media use and political action on the streets of Harare during the January 2019 protests.</p>
+              <a href="https://www.academia.edu/50317306/AN_ANALYSIS_OF_THE_ROLE_OF_SOCIAL_MEDIA_IN_INFLUENCING_OFFLINE_POLITICAL_ACTIVISM_A_CASE_STUDY_OF_THE_JANUARY_2019_PROTESTS_IN_HARARE_ZIMBABWE" target="_blank" rel="noopener" class="mt-3 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the dissertation <span aria-hidden="true">↗</span></a>
             </div>
-            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Taking notes at a training session on nationality law and statelessness, a subject he has reported on for The Zimbabwe Independent and The African Reviewer.</figcaption>
-          </figure>
+          </li>
+        </ol>
+
+        <!-- Books -->
+        <h2 id="books" class="mt-16 font-serif text-3xl sm:text-4xl font-semibold tracking-tight">Books</h2>
+        <div class="mt-8 grid md:grid-cols-2 gap-10 md:gap-12">
+          <article class="border-t-2 border-accent pt-6">
+            <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Author <span aria-hidden="true">·</span> Royalty Books <span aria-hidden="true">·</span> 2018</p>
+            <h3 class="mt-2 font-serif text-3xl font-semibold italic">Bleeding Hearts</h3>
+            <p class="mt-3 text-lg leading-relaxed text-ink-soft">I wrote this guide for young people navigating dating, relationships and heartbreak.</p>
+            <a href="https://www.herald.co.zw/book-plays-modern-aunt-for-youths/" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm font-semibold text-accent hover:text-accent-dark underline underline-offset-4 decoration-2">Read the review <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="border-t-2 border-accent pt-6">
+            <p class="font-sans text-xs uppercase tracking-[0.15em] text-ink-mute">Editor <span aria-hidden="true">·</span> Esteem Communications <span aria-hidden="true">·</span> 2019</p>
+            <h3 class="mt-2 font-serif text-3xl font-semibold italic">The Cactus Creed</h3>
+            <p class="mt-3 text-lg leading-relaxed text-ink-soft">I edited Tafadzwa Ruwambara’s book about hope and perseverance in difficult times.</p>
+          </article>
         </div>
       </div>
     </section>
 
     <!-- ============================== AWARDS ============================== -->
-    <section id="awards" class="border-t border-rule" aria-labelledby="awards-heading">
+    <section id="awards" class="border-t border-rule bg-paper-deep" aria-labelledby="awards-heading">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
-        <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Recognition</p>
-        <h2 id="awards-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">Awards &amp; Recognition</h2>
-        <p class="mt-4 text-lg sm:text-xl leading-relaxed text-ink-soft max-w-2xl">Nearly 20 awards for excellence in journalism, across environmental reporting, education, inclusion and human rights.</p>
+        <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Awards and recognition</p>
+        <h2 id="awards-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">21 journalism honours in three years</h2>
+        <p class="mt-6 text-lg sm:text-xl leading-relaxed text-ink-soft max-w-3xl">I’ve won 20 journalism awards in Zimbabwe and placed second runner-up in the English Online category at the Pan-African Re/Insurance Journalism Awards.</p>
 
-        <!-- To add an award: copy an <li> into the right year, or copy a whole year block. -->
-        <div class="mt-10 grid md:grid-cols-12 gap-8 md:gap-10 border-t border-rule pt-10">
-          <h3 class="md:col-span-3 font-serif text-3xl font-semibold text-accent">2026</h3>
-          <ul class="md:col-span-9 grid sm:grid-cols-2 gap-x-10 gap-y-6">
-            <li><span class="block text-xl font-medium text-ink">Yasser Arafat Journalist of the Year</span><span class="font-sans text-sm text-ink-mute">National Journalism and Media Awards (NJAMA) <span class="whitespace-nowrap">2025–2026</span></span></li>
-            <li><span class="block text-xl font-medium text-ink">Environment Journalist of the Year</span><span class="font-sans text-sm text-ink-mute">National Journalism and Media Awards (NJAMA) <span class="whitespace-nowrap">2025–2026</span></span></li>
-          </ul>
+        <!-- To add an award: copy one <article> block below. -->
+        <div class="mt-12 grid md:grid-cols-2 gap-x-12 gap-y-10">
+          <article class="border-t border-rule pt-6">
+            <h3 class="font-serif text-2xl font-semibold">Seven National Journalism and Media Awards</h3>
+            <div class="mt-3 space-y-3 text-lg leading-relaxed text-ink-soft">
+              <p>I’ve won the Yasser Arafat Journalist of the Year award four times. My other three NJAMA wins recognised my reporting on early childhood development, health and the environment.</p>
+              <p>One of my Yasser Arafat awards recognised a story I wrote for 263Chat tracing the historical roots of southern African support for Palestine.</p>
+            </div>
+            <div class="mt-4 flex flex-wrap gap-x-5 gap-y-2 font-sans text-sm">
+              <a href="https://www.263chat.com/263chats-award-winning-story-shines-light-on-palestinian-struggle/" target="_blank" rel="noopener" class="text-accent hover:text-accent-dark underline underline-offset-4">The Palestine story <span aria-hidden="true">↗</span></a>
+              <a href="images/cert-njama-2026-yasser-arafat.jpg" target="_blank" class="text-accent hover:text-accent-dark underline underline-offset-4">Certificate: Yasser Arafat Journalist of the Year, NJAMA 2025–26</a>
+              <a href="images/cert-njama-2026-environment.jpg" target="_blank" class="text-accent hover:text-accent-dark underline underline-offset-4">Certificate: Environment Journalist of the Year, NJAMA 2025–26</a>
+            </div>
+          </article>
+
+          <article class="border-t border-rule pt-6">
+            <h3 class="font-serif text-2xl font-semibold">Five environmental reporting awards</h3>
+            <p class="mt-3 text-lg leading-relaxed text-ink-soft">My five awards from Rainbow Tourism Group and Environment Africa include Environmental Reporter of the Year and recognition for stories on wildlife conservation, water and sanitation, and the relationship between gender and the environment.</p>
+            <a href="https://www.newziana.co.zw/zimbabwes-environmental-journalists-celebrated-for-driving-change/page/2/?et_blog=" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm text-accent hover:text-accent-dark underline underline-offset-4">Awards report <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="border-t border-rule pt-6">
+            <h3 class="font-serif text-2xl font-semibold">Five awards for reporting on the right to education</h3>
+            <p class="mt-3 text-lg leading-relaxed text-ink-soft">I’ve received five Human Rights-Based Education Reporting Awards from the Amalgamated Rural Teachers Union of Zimbabwe. In 2024, I won the overall prize and the awards for best male journalist and best online journalist.</p>
+          </article>
+
+          <article class="border-t border-rule pt-6">
+            <h3 class="font-serif text-2xl font-semibold">Three insurance reporting awards</h3>
+            <p class="mt-3 text-lg leading-relaxed text-ink-soft">The Insurance and Pensions Commission has recognised my reporting on insurance three times, including my work on access to insurance for people often excluded from cover.</p>
+            <a href="https://www.newzimbabwe.com/newzimbabwe-com-journalist-scoops-media-excellence-award/" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm text-accent hover:text-accent-dark underline underline-offset-4">Awards report <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="border-t border-rule pt-6">
+            <h3 class="font-serif text-2xl font-semibold">Amnesty International Zimbabwe</h3>
+            <p class="mt-3 text-lg leading-relaxed text-ink-soft">I won the Sexual and Reproductive Health and Rights Reporter of the Year award for “Seen at Birth, Lost Amid Pain, Shame and Blame”, published by 263Chat.</p>
+            <a href="https://news.hericommedia.com/amnesty-international-zimbabwe-honours-2026-top-human-rights-reporters" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm text-accent hover:text-accent-dark underline underline-offset-4">Awards report <span aria-hidden="true">↗</span></a>
+          </article>
+
+          <article class="border-t border-rule pt-6">
+            <h3 class="font-serif text-2xl font-semibold">Pan-African Re/Insurance Journalism Awards</h3>
+            <p class="mt-3 text-lg leading-relaxed text-ink-soft">I placed second runner-up in the English Online category at the 11th edition in Kigali for “Included at Sign-Up, Excluded at Payout: Why Claims Are Breaking Zimbabwe’s Microinsurance Promise”, published by 263Chat.</p>
+            <a href="https://www.continental-re.com/winners-for-11th-pan-african-reinsurance-journalism-awards-announced/?lang=eng" target="_blank" rel="noopener" class="mt-4 inline-block font-sans text-sm text-accent hover:text-accent-dark underline underline-offset-4">Winners announcement <span aria-hidden="true">↗</span></a>
+          </article>
         </div>
-        <div class="mt-10 grid md:grid-cols-12 gap-8 md:gap-10 border-t border-rule pt-10">
-          <h3 class="md:col-span-3 font-serif text-3xl font-semibold text-accent">2025</h3>
-          <ul class="md:col-span-9 grid sm:grid-cols-2 gap-x-10 gap-y-6">
-            <li><span class="block text-xl font-medium text-ink">Environmental Reporter of the Year</span><span class="font-sans text-sm text-ink-mute">Environmental Reporter Awards 2025, for 263Chat</span></li>
-            <li><span class="block text-xl font-medium text-ink">Yasser Arafat Journalist of the Year, Runner-up</span><span class="font-sans text-sm text-ink-mute">National Journalism and Media Awards (NJAMA) <span class="whitespace-nowrap">2024–2025</span></span></li>
-            <li><span class="block text-xl font-medium text-ink">Early Childhood Development Journalist of the Year, Runner-up</span><span class="font-sans text-sm text-ink-mute">National Journalism and Media Awards (NJAMA) <span class="whitespace-nowrap">2024–2025</span></span></li>
-          </ul>
-        </div>
-        <div class="mt-10 grid md:grid-cols-12 gap-8 md:gap-10 border-t border-rule pt-10">
-          <h3 class="md:col-span-3 font-serif text-3xl font-semibold text-accent">2024</h3>
-          <ul class="md:col-span-9 grid sm:grid-cols-2 gap-x-10 gap-y-6">
-            <li><span class="block text-xl font-medium text-ink">Yasser Arafat Journalist of the Year</span><span class="font-sans text-sm text-ink-mute">National Journalism and Media Awards (NJAMA) <span class="whitespace-nowrap">2023–2024</span></span></li>
-            <li><span class="block text-xl font-medium text-ink">Inclusive Insurance Journalist of the Year</span><span class="font-sans text-sm text-ink-mute">IPEC Insurance and Pensions Media Awards 2024, for ZimSeen</span></li>
-            <li><span class="block text-xl font-medium text-ink">Overall Winner</span><span class="font-sans text-sm text-ink-mute">ARTUZ Human Rights-Based Education Reporting Awards, for 263Chat</span></li>
-            <li><span class="block text-xl font-medium text-ink">Best Online Journalist</span><span class="font-sans text-sm text-ink-mute">ARTUZ Human Rights-Based Education Reporting Awards, for 263Chat</span></li>
-            <li><span class="block text-xl font-medium text-ink">Best Male Journalist</span><span class="font-sans text-sm text-ink-mute">ARTUZ Human Rights-Based Education Reporting Awards, for 263Chat</span></li>
-            <li><span class="block text-xl font-medium text-ink">Best Gender and the Environment Story</span><span class="font-sans text-sm text-ink-mute">Environmental Reporter Awards</span></li>
-          </ul>
-        </div>
-        <div class="mt-10 grid md:grid-cols-12 gap-8 md:gap-10 border-t border-rule pt-10">
-          <h3 class="md:col-span-3 font-serif text-3xl font-semibold text-accent">2023</h3>
-          <ul class="md:col-span-9 grid sm:grid-cols-2 gap-x-10 gap-y-6">
-            <li><span class="block text-xl font-medium text-ink">Best Water and Sanitation Story</span><span class="font-sans text-sm text-ink-mute">Environmental Reporter Awards</span></li>
-          </ul>
+
+        <p class="mt-12 pt-6 border-t border-rule font-sans text-sm text-ink-mute">Additional distinction outside the 21 honours: special mention, 2024 Global AMR Media Awards, for reporting on antimicrobial resistance. <a href="https://www.citizen-news.org/2024/11/global-amr-media-awardees-2024.html?m=0" target="_blank" rel="noopener" class="text-accent hover:text-accent-dark underline underline-offset-4">Awardees list <span aria-hidden="true">↗</span></a></p>
+      </div>
+    </section>
+
+    <!-- ============================== PHOTOGRAPHS ============================== -->
+    <section id="photos" class="border-t border-rule" aria-labelledby="photos-heading">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3">Photographs</p>
+        <h2 id="photos-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight mb-10">Reporting and recognition</h2>
+
+        <!--
+          To add a photo: put the file in images/ and copy one <figure> block below.
+          Photos are cropped to 4:3. For a tall photo, use object-top so faces stay in frame.
+        -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-10">
+          <figure>
+            <div class="aspect-[4/3] bg-rule overflow-hidden">
+              <img src="images/njama-2025-certificate.jpg" alt="Tendai Makaripe holding his Environment Journalist of the Year certificate on stage between two presenters" width="1400" height="933" loading="lazy" class="w-full h-full object-cover" />
+            </div>
+            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Tendai Makaripe receives the Environment Journalist of the Year award at the 2025–26 National Journalism and Media Awards.</figcaption>
+          </figure>
+          <figure>
+            <div class="aspect-[4/3] bg-rule overflow-hidden">
+              <img src="images/njama-2025-applause.jpg" alt="Tendai Makaripe smiling with his certificate as a presenter applauds" width="1400" height="1050" loading="lazy" class="w-full h-full object-cover" />
+            </div>
+            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Makaripe receives the Yasser Arafat Journalist of the Year award at the 2025–26 National Journalism and Media Awards. <span class="not-italic font-sans text-xs text-ink-mute">Photo via @palestineinzimbab on TikTok</span></figcaption>
+          </figure>
+          <figure>
+            <div class="aspect-[4/3] bg-rule overflow-hidden">
+              <img src="images/njama-2025-handshake.jpg" alt="Tendai Makaripe shaking hands with a presenter on stage" width="1400" height="1050" loading="lazy" class="w-full h-full object-cover" />
+            </div>
+            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Makaripe greets a presenter at the 2025–26 National Journalism and Media Awards. <span class="not-italic font-sans text-xs text-ink-mute">Photo via @palestineinzimbab on TikTok</span></figcaption>
+          </figure>
+          <figure>
+            <div class="aspect-[4/3] bg-rule overflow-hidden">
+              <img src="images/ipec-award-2024.jpg" alt="Tendai Makaripe holding a certificate and trophy on stage with three award presenters" width="1080" height="727" loading="lazy" class="w-full h-full object-cover object-center" />
+            </div>
+            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Makaripe receives the Inclusive Insurance award at the Insurance and Pensions Media Awards.</figcaption>
+          </figure>
+          <figure>
+            <div class="aspect-[4/3] bg-rule overflow-hidden">
+              <img src="images/njama-awards.jpg" alt="Tendai Makaripe in a checked three-piece suit and bow tie" width="933" height="1400" loading="lazy" class="w-full h-full object-cover object-top" />
+            </div>
+            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Makaripe arrives at the National Journalism and Media Awards.</figcaption>
+          </figure>
+          <figure>
+            <div class="aspect-[4/3] bg-rule overflow-hidden">
+              <img src="images/workshop.jpg" alt="Tendai Makaripe taking notes while a facilitator presents slides on nationality law" width="1080" height="719" loading="lazy" class="w-full h-full object-cover object-center" />
+            </div>
+            <figcaption class="mt-3 text-[15px] leading-snug italic text-ink-soft">Makaripe takes notes during a training session on nationality law and statelessness.</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -518,9 +572,8 @@
   <footer id="contact" class="bg-ink text-paper" aria-labelledby="contact-heading">
     <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 grid md:grid-cols-2 gap-12 md:gap-16">
       <div>
-        <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-[#d9a3ab] mb-3">Get in touch</p>
-        <h2 id="contact-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">Contact</h2>
-        <p class="mt-6 text-lg sm:text-xl leading-relaxed text-paper/80 max-w-md">For commissions, interviews, media training, research collaborations and speaking.</p>
+        <h2 id="contact-heading" class="font-serif text-4xl sm:text-5xl font-semibold tracking-tight">Contact me</h2>
+        <p class="mt-6 text-lg sm:text-xl leading-relaxed text-paper/80 max-w-md">For reporting assignments, interviews, training, speaking engagements or research collaborations, email me or call.</p>
 
         <a href="mailto:tendaimakaripe@gmail.com" class="mt-8 inline-block font-serif text-2xl sm:text-3xl italic underline underline-offset-[6px] decoration-1 decoration-paper/40 hover:decoration-paper break-all">tendaimakaripe@gmail.com</a>
         <p class="mt-3 font-sans text-sm text-paper/70"><a href="tel:+263773560235" class="hover:text-paper">+263 773 560 235</a></p>
@@ -538,17 +591,21 @@
             <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.87.24-1.46 1.49-1.46h1.59V4.47c-.28-.04-1.22-.12-2.32-.12-2.3 0-3.86 1.4-3.86 3.97v2.18H7.8v3h2.6V21z"/></svg>
             Facebook
           </a>
+          <a href="https://zw.linkedin.com/in/tendai-makaripe-02b953180" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border border-paper/30 px-5 py-3 hover:bg-paper hover:text-ink transition-colors">
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-current"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.65 4.77 6.1V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4z"/></svg>
+            LinkedIn
+          </a>
         </div>
       </div>
 
-      <!-- Secure tips callout. To add Signal or ProtonMail, copy one of the rows in the <dl>. -->
+      <!-- Story tips callout -->
       <aside class="self-start bg-paper text-ink p-6 sm:p-10 border-l-4 border-accent" aria-labelledby="tips-heading">
         <p class="font-sans text-xs font-semibold uppercase tracking-[0.25em] text-accent mb-3 flex items-center gap-2">
           <svg aria-hidden="true" viewBox="0 0 24 24" class="w-4 h-4 fill-none stroke-current" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="1"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
           For sources
         </p>
-        <h3 id="tips-heading" class="font-serif text-2xl sm:text-3xl font-semibold leading-tight">Have a tip? Reach out securely.</h3>
-        <p class="mt-4 text-base sm:text-lg leading-relaxed text-ink-soft">WhatsApp messages are end-to-end encrypted. Use a personal phone and network, not a work one. Your identity will be protected.</p>
+        <h3 id="tips-heading" class="font-serif text-2xl sm:text-3xl font-semibold leading-tight">Have a story tip?</h3>
+        <p class="mt-4 text-base sm:text-lg leading-relaxed text-ink-soft">Start with a brief message asking to speak. Please leave out names, sensitive files and details that could identify you or others. We can discuss confidentiality before you share more.</p>
         <dl class="mt-6 space-y-4 font-sans text-sm">
           <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 border-t border-rule pt-4">
             <dt class="text-xs uppercase tracking-[0.15em] text-ink-mute">WhatsApp</dt>
@@ -571,22 +628,56 @@
   </footer>
 
   <script>
-    // Beat tabs: show the stories whose data-category matches the selected tab
     (function () {
-      const tabs = document.querySelectorAll('.tab');
-      const clips = document.querySelectorAll('.clip');
+      // Topic tabs: show the stories whose data-category matches the selected tab.
+      // On phones only the first three matching stories show until "Show all stories" is pressed.
+      const tabs = Array.from(document.querySelectorAll('.tab'));
+      const clips = Array.from(document.querySelectorAll('.clip'));
+      const list = document.getElementById('clips');
+      const more = document.getElementById('show-all');
       const on  = ['border-accent', 'text-ink', 'font-semibold'];
       const off = ['border-transparent', 'text-ink-mute'];
-      tabs.forEach(tab => tab.addEventListener('click', () => {
+
+      function apply(filter) {
+        let shown = 0;
+        clips.forEach(c => {
+          const match = filter === 'all' || c.dataset.category === filter;
+          c.hidden = !match;
+          c.classList.toggle('extra', match && ++shown > 3);
+        });
+        more.hidden = !list.classList.contains('collapsed') || shown <= 3;
+      }
+
+      function select(tab) {
         tabs.forEach(t => {
           const active = t === tab;
           t.setAttribute('aria-selected', active);
+          t.tabIndex = active ? 0 : -1;
           t.classList.remove(...(active ? off : on));
           t.classList.add(...(active ? on : off));
         });
-        const f = tab.dataset.filter;
-        clips.forEach(c => { c.hidden = !(f === 'all' || c.dataset.category === f); });
-      }));
+        apply(tab.dataset.filter);
+      }
+
+      tabs.forEach((tab, i) => {
+        tab.tabIndex = i === 0 ? 0 : -1;
+        tab.addEventListener('click', () => select(tab));
+        tab.addEventListener('keydown', e => {
+          const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+          if (!step) return;
+          e.preventDefault();
+          const next = tabs[(i + step + tabs.length) % tabs.length];
+          next.focus();
+          select(next);
+        });
+      });
+
+      more.addEventListener('click', () => {
+        list.classList.remove('collapsed');
+        more.hidden = true;
+      });
+
+      apply('all');
       document.getElementById('year').textContent = new Date().getFullYear();
     })();
   </script>
