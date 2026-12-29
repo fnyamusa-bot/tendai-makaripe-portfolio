@@ -12,3 +12,7 @@ Rebuild the images (needs Playwright):
 ```bash
 node render.js && node rmock.js && node render-hires.js
 ```
+
+## Teal on blue version
+
+`cover-teal.html`, `profile-teal.html` and `mock-teal.html` use navy #081634, blue circles #0E2350 and #01308A, teal #14B8A6 and aqua text #CDEDEA. Rebuild with `node render-teal.js`. Its files have "(teal)" in their names.
