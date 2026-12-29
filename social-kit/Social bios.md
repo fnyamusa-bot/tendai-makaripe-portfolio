@@ -16,7 +16,7 @@ I’m managing editor of The Narrative Network and founding editor of Children�
 
 I also teach journalism and research methods. For assignments, interviews, training or research collaborations, send me a message.
 
-**Website:** https://tendai-makaripe-portfolio.vercel.app
+**Website:** https://tendaimakaripe.co.zw
 **Email:** tendaimakaripe@gmail.com
 **Phone and WhatsApp:** +263 773 560 235
 **Button:** Send message (or WhatsApp)
@@ -28,7 +28,7 @@ Founder, Children’s Voices
 21 journalism honours
 👇 My reporting
 
-Link in bio: https://tendai-makaripe-portfolio.vercel.app
+Link in bio: https://tendaimakaripe.co.zw
 
 ## X (146 of 160 characters)
 Award-winning journalist, editor and media trainer. Managing Editor, The Narrative Network. Founder, Children’s Voices. 21 honours in three years.
@@ -48,5 +48,5 @@ I’ve worked as a journalist since 2013, writing for The Zimbabwe Independent, 
 Open to reporting assignments, media training, speaking and research collaborations.
 
 ## First post to pin
-New look, same work. I’m sharing my reporting from The Narrative Network and Children’s Voices here. See what I’ve been working on 👉 https://tendai-makaripe-portfolio.vercel.app
+New look, same work. I’m sharing my reporting from The Narrative Network and Children’s Voices here. See what I’ve been working on 👉 https://tendaimakaripe.co.zw
 #Journalism #Zimbabwe #ChildrensRights
