@@ -10,5 +10,5 @@ Benfort brand style: navy #081634, circles #0E2350, royal blue #01308A, emerald 
 Rebuild the images (needs Playwright):
 
 ```bash
-node render.js && node rmock.js
+node render.js && node rmock.js && node render-hires.js
 ```
